@@ -17,7 +17,7 @@
   <a href="https://www.stephane-robert.info"><img alt="site: www.stephane-robert.info" src="https://img.shields.io/badge/blog-stephane--robert.info-2dd4bf?style=flat-square&logo=hugo&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/stephanerobert1/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-stephanerobert1-0a66c2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/stephrobert?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/stephrobert?style=flat-square&logo=github&label=followers&color=6366f1"></a>
-  <img alt="2766 stars across 53 public repositories" src="https://img.shields.io/badge/stars-2766%20across%2053%20repos-eab308?style=flat-square&logo=github">
+  <img alt="2768 stars across 53 public repositories" src="https://img.shields.io/badge/stars-2768%20across%2053%20repos-eab308?style=flat-square&logo=github">
 </p>
 
 I am **Stéphane ROBERT**, infrastructure engineer at <a href="https://github.com/linagora"><img src="https://avatars.githubusercontent.com/u/1230365?s=48&v=4" height="18" alt="LINAGORA" align="top"> <b>LINAGORA</b></a>, working from Yffiniac in Brittany, France.
@@ -41,7 +41,7 @@ Four tools, each one because the existing answer did not hold up.
     <td align="center" width="44">🧪</td>
     <td><a href="https://github.com/stephrobert/dsoxlab"><b>dsoxlab</b></a></td>
     <td>hands-on DevSecOps labs that grade the machine, not your typing</td>
-    <td align="right"><a href="https://github.com/stephrobert/dsoxlab/stargazers"><img alt="124 stars" src="https://img.shields.io/github/stars/stephrobert/dsoxlab?style=flat-square&label=&color=eab308"></a></td>
+    <td align="right"><a href="https://github.com/stephrobert/dsoxlab/stargazers"><img alt="125 stars" src="https://img.shields.io/github/stars/stephrobert/dsoxlab?style=flat-square&label=&color=eab308"></a></td>
   </tr>
   <tr>
     <td align="center" width="44">🛰️</td>
@@ -53,7 +53,7 @@ Four tools, each one because the existing answer did not hold up.
     <td align="center" width="44">🛡️</td>
     <td><a href="https://github.com/stephrobert/pavois"><b>pavois</b></a></td>
     <td>Linux compliance that reads the running config, not the files</td>
-    <td align="right"><a href="https://github.com/stephrobert/pavois/stargazers"><img alt="140 stars" src="https://img.shields.io/github/stars/stephrobert/pavois?style=flat-square&label=&color=eab308"></a></td>
+    <td align="right"><a href="https://github.com/stephrobert/pavois/stargazers"><img alt="141 stars" src="https://img.shields.io/github/stars/stephrobert/pavois?style=flat-square&label=&color=eab308"></a></td>
   </tr>
 </table>
 
@@ -188,7 +188,7 @@ Free, in French, and updated far more often than this README. Roughly a hundred 
 
 ## 🎓 Free training catalogs
 
-**20 catalogs, 788 labs.** Self-hosted, runnable, no signup wall, no SaaS. Every one of them is driven by [dsoxlab](https://github.com/stephrobert/dsoxlab) and graded the way the real exams grade: on the state of the machine after a reboot, not on the commands you typed.
+**20 catalogs, 798 labs.** Self-hosted, runnable, no signup wall, no SaaS. Every one of them is driven by [dsoxlab](https://github.com/stephrobert/dsoxlab) and graded the way the real exams grade: on the state of the machine after a reboot, not on the commands you typed.
 
 <table>
   <tr><th align="left">Catalog</th><th align="right">Labs</th><th align="left">What it covers</th></tr>
@@ -209,7 +209,7 @@ Free, in French, and updated far more often than this README. Roughly a hundred 
   </tr>
   <tr>
     <td><a href="https://github.com/stephrobert/terraform-dsoxlab-training"><b>terraform-dsoxlab-training</b></a> <sub>★ 28</sub></td>
-    <td align="right">91</td>
+    <td align="right">101</td>
     <td>Lab pédagogique public de la formation Terraform (parcours du blog).</td>
   </tr>
   <tr>
