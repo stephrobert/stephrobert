@@ -188,7 +188,7 @@ Free, in French, and updated far more often than this README. Roughly a hundred 
 
 ## 🎓 Free training catalogs
 
-**20 catalogs, 827 labs.** Self-hosted, runnable, no signup wall, no SaaS. Every one of them is driven by [dsoxlab](https://github.com/stephrobert/dsoxlab) and graded the way the real exams grade: on the state of the machine after a reboot, not on the commands you typed.
+**20 catalogs, 828 labs.** Self-hosted, runnable, no signup wall, no SaaS. Every one of them is driven by [dsoxlab](https://github.com/stephrobert/dsoxlab) and graded the way the real exams grade: on the state of the machine after a reboot, not on the commands you typed.
 
 <table>
   <tr><th align="left">Catalog</th><th align="right">Labs</th><th align="left">What it covers</th></tr>
@@ -204,7 +204,7 @@ Free, in French, and updated far more often than this README. Roughly a hundred 
   </tr>
   <tr>
     <td><a href="https://github.com/stephrobert/terraform-dsoxlab-training"><b>terraform-dsoxlab-training</b></a> <sub>★ 29</sub></td>
-    <td align="right">104</td>
+    <td align="right">105</td>
     <td>Lab pédagogique public de la formation Terraform (parcours du blog).</td>
   </tr>
   <tr>
