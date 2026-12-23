@@ -17,7 +17,7 @@
   <a href="https://www.stephane-robert.info"><img alt="site: www.stephane-robert.info" src="https://img.shields.io/badge/blog-stephane--robert.info-2dd4bf?style=flat-square&logo=hugo&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/stephanerobert1/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-stephanerobert1-0a66c2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/stephrobert?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/stephrobert?style=flat-square&logo=github&label=followers&color=6366f1"></a>
-  <img alt="2841 stars across 54 public repositories" src="https://img.shields.io/badge/stars-2841%20across%2054%20repos-eab308?style=flat-square&logo=github">
+  <img alt="2846 stars across 54 public repositories" src="https://img.shields.io/badge/stars-2846%20across%2054%20repos-eab308?style=flat-square&logo=github">
 </p>
 
 I am **Stéphane ROBERT**, infrastructure engineer at <a href="https://github.com/linagora"><img src="https://avatars.githubusercontent.com/u/1230365?s=48&v=4" height="18" alt="LINAGORA" align="top"> <b>LINAGORA</b></a>, working from Yffiniac in Brittany, France.
@@ -188,7 +188,7 @@ Free, in French, and updated far more often than this README. Roughly a hundred 
 
 ## 🎓 Free training catalogs
 
-**21 catalogs, 850 labs.** Self-hosted, runnable, no signup wall, no SaaS. Every one of them is driven by [dsoxlab](https://github.com/stephrobert/dsoxlab) and graded the way the real exams grade: on the state of the machine after a reboot, not on the commands you typed.
+**21 catalogs, 851 labs.** Self-hosted, runnable, no signup wall, no SaaS. Every one of them is driven by [dsoxlab](https://github.com/stephrobert/dsoxlab) and graded the way the real exams grade: on the state of the machine after a reboot, not on the commands you typed.
 
 <table>
   <tr><th align="left">Catalog</th><th align="right">Labs</th><th align="left">What it covers</th></tr>
@@ -198,12 +198,12 @@ Free, in French, and updated far more often than this README. Roughly a hundred 
     <td>Labs vérifiables pour la formation Kubernetes du blog Stéphane Robert.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/stephrobert/ansible-training"><b>ansible-training</b></a> <sub>★ 122</sub></td>
-    <td align="right">113</td>
+    <td><a href="https://github.com/stephrobert/ansible-training"><b>ansible-training</b></a> <sub>★ 123</sub></td>
+    <td align="right">114</td>
     <td>Lab pédagogique public de la formation Ansible RHCE EX294 2026.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/stephrobert/terraform-dsoxlab-training"><b>terraform-dsoxlab-training</b></a> <sub>★ 29</sub></td>
+    <td><a href="https://github.com/stephrobert/terraform-dsoxlab-training"><b>terraform-dsoxlab-training</b></a> <sub>★ 30</sub></td>
     <td align="right">105</td>
     <td>Lab pédagogique public de la formation Terraform (parcours du blog).</td>
   </tr>
@@ -213,7 +213,7 @@ Free, in French, and updated far more often than this README. Roughly a hundred 
     <td>Labs vérifiables de la formation Conteneurisation du blog.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/stephrobert/linux-dsoxlab-training"><b>linux-dsoxlab-training</b></a> <sub>★ 52</sub></td>
+    <td><a href="https://github.com/stephrobert/linux-dsoxlab-training"><b>linux-dsoxlab-training</b></a> <sub>★ 53</sub></td>
     <td align="right">89</td>
     <td>Plateforme de labs pédagogiques pour la formation Linux du blog Stéphane Robert.</td>
   </tr>
@@ -283,7 +283,7 @@ Free, in French, and updated far more often than this README. Roughly a hundred 
     <td>Le Python qu'un ingénieur DevOps ou DevSecOps écrit chaque semaine</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/stephrobert/proxmox-dsoxlab-training"><b>proxmox-dsoxlab-training</b></a> <sub>★ 1</sub></td>
+    <td><a href="https://github.com/stephrobert/proxmox-dsoxlab-training"><b>proxmox-dsoxlab-training</b></a> <sub>★ 2</sub></td>
     <td align="right">6</td>
     <td>Labs Proxmox VE pour dsoxlab : installer soi-même un hyperviseur de type 1, puis l'exploiter, le sécuriser et l'automatiser.</td>
   </tr>
