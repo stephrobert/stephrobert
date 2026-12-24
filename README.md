@@ -167,11 +167,11 @@ pavois bundle before.json after.json  # signable evidence
 
 Free, in French, and updated far more often than this README. Roughly a hundred articles and a full DevOps course live at **[www.stephane-robert.info](https://www.stephane-robert.info)**.
 
+- **[Protéger mon travail pour continuer à le partager](https://www.stephane-robert.info/post/proteger-mon-travail-pour-continuer-a-le-partager/)** <sub>2026-12-23</sub>
 - **[DSOXLab : un espace de formation dans le terminal, du cours à la validation](https://www.stephane-robert.info/post/dsoxlab-espace-de-formation-terminal/)** <sub>2026-12-11</sub>
 - **[Kubernetes : une formation entièrement revue, et un nouveau chantier autour des applications générées par IA](https://www.stephane-robert.info/post/kubernetes-revue-applications-generees-ia/)** <sub>2026-11-15</sub>
 - **[Votre gain de temps ne doit pas devenir notre dette technique](https://www.stephane-robert.info/post/gain-de-temps-dette-technique/)** <sub>2026-10-29</sub>
 - **[Transformer ce site en vraies formations, pas en tas de guides](https://www.stephane-robert.info/post/traiter-la-dette-du-site/)** <sub>2026-10-23</sub>
-- **[Du site de formations au parcours par compétences : où j'en suis](https://www.stephane-robert.info/post/du-site-de-formations-au-parcours-par-competences/)** <sub>2026-10-08</sub>
 
 <p>
   <a href="https://www.stephane-robert.info/post/"><img alt="Read all articles" src="https://img.shields.io/badge/read-all%20articles-2dd4bf?style=flat-square"></a>
