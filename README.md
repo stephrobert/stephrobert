@@ -17,7 +17,7 @@
   <a href="https://www.stephane-robert.info"><img alt="site: www.stephane-robert.info" src="https://img.shields.io/badge/blog-stephane--robert.info-2dd4bf?style=flat-square&logo=hugo&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/stephanerobert1/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-stephanerobert1-0a66c2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/stephrobert?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/stephrobert?style=flat-square&logo=github&label=followers&color=6366f1"></a>
-  <img alt="2847 stars across 54 public repositories" src="https://img.shields.io/badge/stars-2847%20across%2054%20repos-eab308?style=flat-square&logo=github">
+  <img alt="2849 stars across 54 public repositories" src="https://img.shields.io/badge/stars-2849%20across%2054%20repos-eab308?style=flat-square&logo=github">
 </p>
 
 I am **Stéphane ROBERT**, infrastructure engineer at <a href="https://github.com/linagora"><img src="https://avatars.githubusercontent.com/u/1230365?s=48&v=4" height="18" alt="LINAGORA" align="top"> <b>LINAGORA</b></a>, working from Yffiniac in Brittany, France.
@@ -208,12 +208,12 @@ Free, in French, and updated far more often than this README. Roughly a hundred 
     <td>Lab pédagogique public de la formation Terraform (parcours du blog).</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/stephrobert/containers-dsoxlab-training"><b>containers-dsoxlab-training</b></a> <sub>★ 3</sub></td>
+    <td><a href="https://github.com/stephrobert/containers-dsoxlab-training"><b>containers-dsoxlab-training</b></a> <sub>★ 4</sub></td>
     <td align="right">102</td>
     <td>Labs vérifiables de la formation Conteneurisation du blog.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/stephrobert/linux-dsoxlab-training"><b>linux-dsoxlab-training</b></a> <sub>★ 53</sub></td>
+    <td><a href="https://github.com/stephrobert/linux-dsoxlab-training"><b>linux-dsoxlab-training</b></a> <sub>★ 54</sub></td>
     <td align="right">89</td>
     <td>Plateforme de labs pédagogiques pour la formation Linux du blog Stéphane Robert.</td>
   </tr>
